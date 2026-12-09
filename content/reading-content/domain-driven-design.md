@@ -16,6 +16,13 @@ references:
  - '978-0321278654'
 ---
 
+# Concepts
+
+- Model: Simplification, interpretation of a concept.
+- Domain Model: rigorously organized and selective abstraction of the domain knowledge
+- Knowledge Crunching: Process of breaking down (refining) the Domain knowledge.
+- Explanatory models
+
 # Introdução
 
 > Se você estiver tentando adicionar automação a uma empresa humana complicada, seu software não tem como fugir dessa complexidade - tudo que ele pode fazer é controla-la.
@@ -29,6 +36,8 @@ references:
 ## O desafio da complexidade
 
 > Quando a complexidade foge ao controle os desenvolvedores já não podem entender o software bem o suficiente para alterá-lo ou expandi-lo com facilidade e segurança. Por outro lado, um bom design pode criar oportunidades para explorar essas características complexas.
+
+> When this domain complexity is not handled in the design, it won’t matter that the infrastructural technology is well conceived. A successful design must systematically deal with this central aspect of the software.
 
 > 1. Na maioria dos projetos de software, o principal foco de ser o domínio e a lógica do domínio.
 > 2. Designs de domínio complexos devem se basear em um modelo.
@@ -55,13 +64,13 @@ references:
 
 ## Meu Sumário
 
-Mapas são modelos que representam aspectos da realidade. Uma simplificação da realidade. Programas de software estão relacionados com domínios de negócio. Modelos ajudam em estruturar o conhecimento necessário para criar o software de forma simplificada.
+Mapas são modelos que representam aspectos da realidade. Um Modelo é uma simplificação consciente e seletiva da realidade. Programas de software estão relacionados com domínios de negócio. Modelos ajudam em estruturar o conhecimento necessário para criar o software de forma simplificada.
 
 O foco dos modelos é transmitir o conhecimento, e não detalhar todo o conhecimento existente.
 
 Um modelo DDD tem 3 utilidades básicas:
 
-1. *O modelo e o coração do design dão forma um ao outro*: Modelo e implementação tem ligação intima.
+1. *O modelo é o coração do design dão forma um ao outro*: Modelo e implementação tem ligação intima. Não ser capaz de manter ambos vinculados acarreta em problemas pro projeto.
 2. *O modelo é a espinha dorsal de uma linguagem utilizada por todos os membros da equipe*: Linguagem de comunicação entre desenvolvedores e especialistas.
 3. *O modelo é um conhecimento destilado*: É a forma que a equipe entende e estrutura o sistema. É dinâmico e evolui.
 
@@ -158,7 +167,7 @@ Conforme o entendimento dos desenvolvedores evolui, o modelo acaba sendo refinad
 
 ### Documentos de design escritos
 
-> Cada processo Agile tem sua própria filosofia sobre os documentos. O Extreme Programming defende não usar absolutamente nenhum documento de dessign extra e deixar o código falar por si mesmo.
+> Cada processo Agile tem sua própria filosofia sobre os documentos. O Extreme Programming defende não usar absolutamente nenhum documento de design extra e deixar o código falar por si mesmo.
 
 > Outros documentos precisam esclarecer o significado, fazer entender as estruturas em larga escala e concentrar a atenção nos elementos principais.
 
@@ -188,17 +197,8 @@ Inicialmente a linguagem e o modelo que surge dela não são tão eficazes e fle
 
 Nesse capítulo o autor traz a comparação entre dois diálogos comparando o uso ou não uso de uma linguagem onipresente.
 
+Diagramas devem focar em demonstrar esqueletos de ideias e não representar todas as interações possiveis.
 
+Documentos devem complementar código e escrita. O documento deve usar a linguagem ubiquota e evoluir junto com ela.
 
-
-
-
-
-
-
-
-
-
-
-
-
+Pode ser um perigo ter vários modelos separados, porém modelos explicativos podem ser uteis para propagar ideais. Esses modelos não precisam representações de objetos. E podem ser utilizados de forma incremental ao modelo.
